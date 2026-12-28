@@ -4,6 +4,17 @@ Toutes les évolutions notables de ce projet sont documentées dans ce fichier.
 Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/)
 et le versionnage suit [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.3] - 2026-12-28
+
+### Modifié
+
+- **Sécurité de la CI** : les GitHub Actions utilisées par les workflows sont
+  épinglées à un SHA immuable (`actions/checkout` v7.0.1,
+  `actions/setup-python` v7.1.0, `home-assistant/actions/hassfest`,
+  `hacs/action`) afin de se protéger des références mutables.
+- Ajout de **Dependabot** pour suivre automatiquement les mises à jour des
+  GitHub Actions.
+
 ## [1.0.2] - 2026-11-07
 
 ### Modifié
@@ -106,6 +117,7 @@ de la sélection à l'écriture d'une consigne sur le régulateur.
   exemple `Texte de défaut`) sont suffixés `#2`, `#3` … afin que les chemins de
   topic générés soient uniques et reproductibles.
 
+[1.0.3]: https://github.com/Didier57/Siemens-OZW672.01/releases/tag/v1.0.3
 [1.0.2]: https://github.com/Didier57/Siemens-OZW672.01/releases/tag/v1.0.2
 [1.0.1]: https://github.com/Didier57/Siemens-OZW672.01/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Didier57/Siemens-OZW672.01/releases/tag/v1.0.0
